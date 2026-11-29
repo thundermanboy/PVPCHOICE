@@ -1,0 +1,10 @@
+combat-duration-seconds: 60
+combat-log-penalty: true
+pvp-default: false
+purge:
+  broadcast: true
+  thunder-weather: true
+  title: "&4&lPURGE ACTIVE"
+  subtitle: "&cPvP is enabled server-wide!"
+  end-title: "&a&lPURGE ENDED"
+  end-subtitle: "&7Your previous PvP preferences are restored."
